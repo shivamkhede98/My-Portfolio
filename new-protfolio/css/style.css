@@ -1,0 +1,324 @@
+@import url('https://fonts.googleapis.com/css2?family=Asimovian&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    background-color: beige;
+
+}
+
+
+main {
+    width: 99vw;
+
+}
+
+.profile-contaner {
+    width: 20%;
+    height: 100vh;
+    position: fixed;
+    /* background-color: aquamarine; */
+}
+
+.profile {
+    width: 100%;
+    height: 45%;
+    background-color: rgb(0, 7, 12);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.profile-img {
+    width: 90%;
+    height: 90%;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.profile-pic {
+    width: 150px;
+    height: 150px;
+    background-color: black;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.title,
+h1 {
+    margin-top: 5px;
+    color: rgb(255, 255, 255);
+    font-size: 25px;
+    font-family: "Asimovian", sans-serif;
+    background-color: rgb(0, 7, 12);
+}
+
+.icons {
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    background-color: rgb(0, 7, 12);
+}
+
+.icons li {
+    list-style: none;
+    font-size: 30px;
+
+}
+
+.icons li,
+a,
+i {
+    background-color: rgb(0, 7, 12);
+    color: #ffffff;
+}
+
+.icons .i:hover {
+    color: #ff7e7e;
+    transition: 0.4s;
+}
+
+.navigation {
+    width: 100%;
+    height: 55%;
+    background-color: rgb(0, 7, 12);
+
+}
+
+.nav-bar {
+    font-size: 20px;
+    width: 100%;
+    height: 100%;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    background-color: rgb(0, 7, 12);
+
+}
+
+.nav-bar a {
+    text-decoration: none;
+    color: rgb(2, 55, 90);
+    font-weight: 600;
+    color: #ffffff;
+}
+
+.i {
+    margin: 10px;
+}
+
+.main-contaner {
+    width: 80%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    right: 0;
+}
+
+.First-sec {
+    width: 100%;
+    height: 100%;
+    background-color: beige;
+}
+
+.bg-img img {
+    width: 100%;
+    height: 100vh;
+    object-fit: cover;
+}
+
+.bg-cover {
+    width: 100%;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.758);
+    position: absolute;
+    top: 0;
+    right: 0;
+}
+
+.home-details {
+    position: absolute;
+    top: 50%;
+    left: 6%;
+    background: none;
+    color: #ffffff;
+    font-size: 50px;
+}
+
+.span {
+    background: none;
+    color: #ffffff;
+}
+
+hr {
+    margin: 15px 0px;
+    opacity: 0.5;
+}
+
+.second-sec,
+.third-sec,
+.fourth-sec,
+.fifth-sec {
+    width: 100%;
+    height: 100vh;
+    background-color: rgb(0, 7, 12);
+}
+
+.end-sec-line {
+    width: 100%;
+    height: 1px;
+    color: #ffffff;
+    margin: 0;
+}
+
+.second-sec-title {
+    width: 100%;
+    height: 30%;
+    background-color: rgb(0, 7, 12);
+}
+
+.second-sec-h2,
+.second-sec-pera {
+    background-color: rgb(0, 7, 12);
+    color: #ffffff;
+    padding: 20px;
+
+}
+
+.second-sec-h2 {
+    text-decoration: underline;
+}
+
+.second-sec-cont {
+    width: 100%;
+    height: 70%;
+    display: flex;
+}
+
+.title-img {
+    width: 40%;
+    height: 100%;
+    background-color: rgb(0, 66, 66);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.second-sec-img{
+    width: 97%;
+    height: 97%;
+    object-fit: cover;
+}
+.second-sec-contant {
+    width: 60%;
+    height: 100%;
+    background-color: rgb(0, 23, 23);
+}
+
+.second-sec-text {
+    width: 100%;
+}
+
+.sec-heading {
+    font-size: 20px;
+    height: 2rem;
+    margin: 20px 0px;
+    padding-left: 10px;
+    background-color: rgb(0, 23, 23);
+    color: #ffffff;
+}
+
+.divided-text {
+    display: flex;
+    height: 15rem;
+}
+.second-sec-text{
+    background: none;
+    padding-left: 20px;
+    color: gray;
+}
+
+.text1 ,.text2, li , b{
+   list-style: none;
+   padding-left: 20px;
+   background-color: rgb(0, 23, 23);
+   color: #ffff;
+}
+.fa-solid{
+    background: none;
+    
+}
+.text1,
+.text2 {
+    width: 50%;
+    height: 100%;
+    display: flex;
+    align-items: stretch;
+    justify-content: space-evenly;
+    align-content: center;
+    flex-direction: column;
+    font-size: 20px;
+  background-color: rgb(0, 23, 23);
+
+}
+
+.third-sec{
+    width: 100%;
+    height: 100vh;
+    background-color: rgb(0, 23, 23);
+    color: #ffff;
+    
+}
+.third-sec-box{
+    width: 100%;
+    height: 20%;
+    background-color: rgb(0, 23, 23);
+    color: #ffff;
+    background: none;
+}
+.skil-title {
+      width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #ffffff;
+    background: none;
+}
+.skil-title b,div{
+    background: none;
+    color: #ffffff;
+    padding: 0;
+}
+.third-sec-heading{
+    font-size: 20px;
+}
+.skil-mitter{
+    width: 100%;
+    height: 2rem;
+    background-color: blue;
+}
+.Skil{
+    display: flex;
+}
+.skil-box{
+        width: 50%;
+        padding: 0px 15px;
+        margin-top: 20px;
+}
+.Skil-name{
+    height: 10%;
+    padding-left: 10px;
+    padding-top: 20px;
+    font-size: 30px;
+    font-weight: 800;
+}
+.Skil-contant{
+    height: 30%;
+}
+.tools-skil{
+    height: 30%;
+}
